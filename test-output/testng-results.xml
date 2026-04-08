@@ -2,96 +2,96 @@
 <testng-results ignored="0" total="7" passed="7" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-04-05T13:27:19 SGT" name="Default suite" finished-at="2026-04-05T13:28:05 SGT" duration-ms="45890">
+  <suite started-at="2026-04-08T16:08:22 SGT" name="SauceDemo Suite" finished-at="2026-04-08T16:09:18 SGT" duration-ms="56177">
     <groups>
     </groups>
-    <test started-at="2026-04-05T13:27:19 SGT" name="Default test" finished-at="2026-04-05T13:28:05 SGT" duration-ms="45890">
+    <test started-at="2026-04-08T16:08:22 SGT" name="SauceDemo Tests" finished-at="2026-04-08T16:09:18 SGT" duration-ms="56177">
       <class name="tests.SauceDemoTest">
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.SauceDemoTest@77888435]" started-at="2026-04-05T13:27:19 SGT" name="setup" finished-at="2026-04-05T13:27:22 SGT" duration-ms="2697" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.SauceDemoTest@1283bb96]" started-at="2026-04-08T16:08:23 SGT" name="setup" finished-at="2026-04-08T16:08:30 SGT" duration-ms="7727" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="testLogin()[pri:1, instance:tests.SauceDemoTest@77888435]" started-at="2026-04-05T13:27:22 SGT" name="testLogin" finished-at="2026-04-05T13:27:28 SGT" duration-ms="5780" status="PASS">
+        <test-method signature="validLoginTest()[pri:1, instance:tests.SauceDemoTest@1283bb96]" started-at="2026-04-08T16:08:30 SGT" name="validLoginTest" finished-at="2026-04-08T16:08:32 SGT" duration-ms="1385" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- testLogin -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.SauceDemoTest@77888435]" started-at="2026-04-05T13:27:28 SGT" name="tearDown" finished-at="2026-04-05T13:27:28 SGT" duration-ms="209" status="PASS">
+        </test-method> <!-- validLoginTest -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:tests.SauceDemoTest@1283bb96]" started-at="2026-04-08T16:08:32 SGT" name="teardown" finished-at="2026-04-08T16:08:32 SGT" duration-ms="300" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.SauceDemoTest@77888435]" started-at="2026-04-05T13:27:28 SGT" name="setup" finished-at="2026-04-05T13:27:30 SGT" duration-ms="1813" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="testAddToCart()[pri:2, instance:tests.SauceDemoTest@77888435]" started-at="2026-04-05T13:27:30 SGT" name="testAddToCart" finished-at="2026-04-05T13:27:41 SGT" duration-ms="11207" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- testAddToCart -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.SauceDemoTest@77888435]" started-at="2026-04-05T13:27:41 SGT" name="tearDown" finished-at="2026-04-05T13:27:41 SGT" duration-ms="199" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.SauceDemoTest@77888435]" started-at="2026-04-05T13:27:41 SGT" name="setup" finished-at="2026-04-05T13:27:43 SGT" duration-ms="1914" status="PASS">
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.SauceDemoTest@1283bb96]" started-at="2026-04-08T16:08:32 SGT" name="setup" finished-at="2026-04-08T16:08:34 SGT" duration-ms="1710" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="testCheckout()[pri:3, instance:tests.SauceDemoTest@77888435]" started-at="2026-04-05T13:27:43 SGT" name="testCheckout" finished-at="2026-04-05T13:27:55 SGT" duration-ms="12101" status="PASS">
+        <test-method signature="invalidLoginTest()[pri:2, instance:tests.SauceDemoTest@1283bb96]" started-at="2026-04-08T16:08:34 SGT" name="invalidLoginTest" finished-at="2026-04-08T16:08:36 SGT" duration-ms="1723" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- testCheckout -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.SauceDemoTest@77888435]" started-at="2026-04-05T13:27:55 SGT" name="tearDown" finished-at="2026-04-05T13:27:55 SGT" duration-ms="208" status="PASS">
+        </test-method> <!-- invalidLoginTest -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:tests.SauceDemoTest@1283bb96]" started-at="2026-04-08T16:08:36 SGT" name="teardown" finished-at="2026-04-08T16:08:36 SGT" duration-ms="268" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.SauceDemoTest@77888435]" started-at="2026-04-05T13:27:55 SGT" name="setup" finished-at="2026-04-05T13:27:57 SGT" duration-ms="1693" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="testInvalidLogin()[pri:4, instance:tests.SauceDemoTest@77888435]" started-at="2026-04-05T13:27:57 SGT" name="testInvalidLogin" finished-at="2026-04-05T13:27:57 SGT" duration-ms="407" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- testInvalidLogin -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.SauceDemoTest@77888435]" started-at="2026-04-05T13:27:57 SGT" name="tearDown" finished-at="2026-04-05T13:27:58 SGT" duration-ms="151" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.SauceDemoTest@77888435]" started-at="2026-04-05T13:27:58 SGT" name="setup" finished-at="2026-04-05T13:27:59 SGT" duration-ms="1734" status="PASS">
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.SauceDemoTest@1283bb96]" started-at="2026-04-08T16:08:36 SGT" name="setup" finished-at="2026-04-08T16:08:38 SGT" duration-ms="2476" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="testEmptyUsername()[pri:5, instance:tests.SauceDemoTest@77888435]" started-at="2026-04-05T13:27:59 SGT" name="testEmptyUsername" finished-at="2026-04-05T13:28:00 SGT" duration-ms="474" status="PASS">
+        <test-method signature="lockedUserLoginTest()[pri:3, instance:tests.SauceDemoTest@1283bb96]" started-at="2026-04-08T16:08:38 SGT" name="lockedUserLoginTest" finished-at="2026-04-08T16:08:39 SGT" duration-ms="1107" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- testEmptyUsername -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.SauceDemoTest@77888435]" started-at="2026-04-05T13:28:00 SGT" name="tearDown" finished-at="2026-04-05T13:28:00 SGT" duration-ms="189" status="PASS">
+        </test-method> <!-- lockedUserLoginTest -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:tests.SauceDemoTest@1283bb96]" started-at="2026-04-08T16:08:39 SGT" name="teardown" finished-at="2026-04-08T16:08:40 SGT" duration-ms="372" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.SauceDemoTest@77888435]" started-at="2026-04-05T13:28:00 SGT" name="setup" finished-at="2026-04-05T13:28:02 SGT" duration-ms="1811" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="testEmptyPassword()[pri:6, instance:tests.SauceDemoTest@77888435]" started-at="2026-04-05T13:28:02 SGT" name="testEmptyPassword" finished-at="2026-04-05T13:28:02 SGT" duration-ms="466" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- testEmptyPassword -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.SauceDemoTest@77888435]" started-at="2026-04-05T13:28:02 SGT" name="tearDown" finished-at="2026-04-05T13:28:02 SGT" duration-ms="175" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.SauceDemoTest@77888435]" started-at="2026-04-05T13:28:02 SGT" name="setup" finished-at="2026-04-05T13:28:04 SGT" duration-ms="1914" status="PASS">
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.SauceDemoTest@1283bb96]" started-at="2026-04-08T16:08:40 SGT" name="setup" finished-at="2026-04-08T16:08:43 SGT" duration-ms="2948" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="testLockedOutUser()[pri:7, instance:tests.SauceDemoTest@77888435]" started-at="2026-04-05T13:28:04 SGT" name="testLockedOutUser" finished-at="2026-04-05T13:28:05 SGT" duration-ms="510" status="PASS">
+        <test-method signature="addToCartTest()[pri:4, instance:tests.SauceDemoTest@1283bb96]" started-at="2026-04-08T16:08:43 SGT" name="addToCartTest" finished-at="2026-04-08T16:08:50 SGT" duration-ms="6992" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- testLockedOutUser -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.SauceDemoTest@77888435]" started-at="2026-04-05T13:28:05 SGT" name="tearDown" finished-at="2026-04-05T13:28:05 SGT" duration-ms="175" status="PASS">
+        </test-method> <!-- addToCartTest -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:tests.SauceDemoTest@1283bb96]" started-at="2026-04-08T16:08:50 SGT" name="teardown" finished-at="2026-04-08T16:08:50 SGT" duration-ms="384" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- tearDown -->
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.SauceDemoTest@1283bb96]" started-at="2026-04-08T16:08:50 SGT" name="setup" finished-at="2026-04-08T16:08:53 SGT" duration-ms="3198" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="goToCartTest()[pri:5, instance:tests.SauceDemoTest@1283bb96]" started-at="2026-04-08T16:08:53 SGT" name="goToCartTest" finished-at="2026-04-08T16:09:01 SGT" duration-ms="7350" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- goToCartTest -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:tests.SauceDemoTest@1283bb96]" started-at="2026-04-08T16:09:01 SGT" name="teardown" finished-at="2026-04-08T16:09:01 SGT" duration-ms="403" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.SauceDemoTest@1283bb96]" started-at="2026-04-08T16:09:01 SGT" name="setup" finished-at="2026-04-08T16:09:05 SGT" duration-ms="4266" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="checkoutTest()[pri:6, instance:tests.SauceDemoTest@1283bb96]" started-at="2026-04-08T16:09:05 SGT" name="checkoutTest" finished-at="2026-04-08T16:09:14 SGT" duration-ms="8314" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkoutTest -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:tests.SauceDemoTest@1283bb96]" started-at="2026-04-08T16:09:14 SGT" name="teardown" finished-at="2026-04-08T16:09:14 SGT" duration-ms="409" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.SauceDemoTest@1283bb96]" started-at="2026-04-08T16:09:14 SGT" name="setup" finished-at="2026-04-08T16:09:17 SGT" duration-ms="2814" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="emptyUsernameTest()[pri:7, instance:tests.SauceDemoTest@1283bb96]" started-at="2026-04-08T16:09:17 SGT" name="emptyUsernameTest" finished-at="2026-04-08T16:09:18 SGT" duration-ms="821" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- emptyUsernameTest -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:tests.SauceDemoTest@1283bb96]" started-at="2026-04-08T16:09:18 SGT" name="teardown" finished-at="2026-04-08T16:09:18 SGT" duration-ms="232" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
       </class> <!-- tests.SauceDemoTest -->
-    </test> <!-- Default test -->
-  </suite> <!-- Default suite -->
+    </test> <!-- SauceDemo Tests -->
+  </suite> <!-- SauceDemo Suite -->
 </testng-results>

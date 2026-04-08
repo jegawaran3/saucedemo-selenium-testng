@@ -5,10 +5,9 @@
     <classes>
       <class name="tests.SauceDemoTest">
         <methods>
-          <include name="testCheckout"/>
+          <include name="checkoutTest"/>
+          <include name="teardown"/>
           <include name="setup"/>
-          <include name="tearDown"/>
-          <include name="testAddToCart"/>
         </methods>
       </class> <!-- tests.SauceDemoTest -->
     </classes>
