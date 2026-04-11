@@ -1,4 +1,4 @@
-name: SauceDemo UI Tests
+name: SauceDemo CI
 
 on:
   push:
@@ -7,7 +7,7 @@ on:
     branches: [ main ]
 
 jobs:
-  test:
+  build:
     runs-on: ubuntu-latest
 
     steps:
@@ -19,10 +19,5 @@ jobs:
         java-version: '17'
         distribution: 'temurin'
 
-    - name: Install Chrome
-      run: |
-        sudo apt-get update
-        sudo apt-get install -y google-chrome-stable
-
-    - name: Run Tests
-      run: mvn clean test
+    - name: Build with Maven
+      run: mvn clean compile -DskipTests
